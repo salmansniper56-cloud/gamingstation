@@ -23,7 +23,30 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
-<!-- ===== ADS: paste your ad network's <head> script here (e.g. Google AdSense) ===== -->
+<!-- Default Consent Mode config -->
+<script>
+    //<![CDATA[
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'analytics_storage': 'denied',
+        'functionality_storage': 'denied',
+        'personalization_storage': 'denied',
+        'security_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 1500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    gtag('set', 'url_passthrough', false);
+    (function(){
+        const s={adStorage:{storageName:"ad_storage",serialNumber:0},analyticsStorage:{storageName:"analytics_storage",serialNumber:1},functionalityStorage:{storageName:"functionality_storage",serialNumber:2},personalizationStorage:{storageName:"personalization_storage",serialNumber:3},securityStorage:{storageName:"security_storage",serialNumber:4},adUserData:{storageName:"ad_user_data",serialNumber:5},adPersonalization:{storageName:"ad_personalization",serialNumber:6}};let c=localStorage.getItem("__lxG__consent__v2");if(c){c=JSON.parse(c);if(c&&c.cls_val)c=c.cls_val;if(c)c=c.split("|");if(c&&c.length&&typeof c[14]!==undefined){c=c[14].split("").map(e=>e-0);if(c.length){let t={};Object.values(s).sort((e,t)=>e.serialNumber-t.serialNumber).forEach(e=>{t[e.storageName]=c[e.serialNumber]?"granted":"denied"});gtag("consent","update",t)}}}
+    })();
+    //]]>
+</script>
+<!-- Clickio Consent Main tag -->
+<script async type="text/javascript" src="//clickiocmp.com/t/consent_251472.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "GTA 5 Online", "url": "https://www.yourdomain.com/gta-5-online.html", "description": "Play GTA 5 Online free in your browser. Explore Los Santos with no download or install. Full controls, performance tips and FAQ.", "genre": ["Action", "Open World", "Driving"], "gamePlatform": "Web browser", "playMode": ["SinglePlayer", "MultiPlayer"], "applicationCategory": "Game", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "NeonStation", "url": "https://www.yourdomain.com/", "logo": "https://www.yourdomain.com/assets/favicon.svg"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yourdomain.com/"}, {"@type": "ListItem", "position": 2, "name": "GTA 5 Online", "item": "https://www.yourdomain.com/gta-5-online.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I play GTA 5 online in my browser?", "acceptedAnswer": {"@type": "Answer", "text": "Yes – press the play button on this page and the game loads inside your browser. There is no separate installer or launcher to set up."}}, {"@type": "Question", "name": "Is GTA 5 Online on NeonStation free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Playing on NeonStation is free with no account or payment required. The site is supported by ads."}}, {"@type": "Question", "name": "Why does GTA 5 take long to load?", "acceptedAnswer": {"@type": "Answer", "text": "Large open-world games have a lot of data to prepare. The first launch can take a few minutes depending on your connection. Keep the tab open and avoid refreshing while it loads."}}, {"@type": "Question", "name": "Does GTA 5 Online work on mobile or tablet?", "acceptedAnswer": {"@type": "Answer", "text": "It is designed for desktop and laptop with keyboard and mouse. Mobile browsers may struggle or have limited controls."}}, {"@type": "Question", "name": "The game is laggy – how can I fix it?", "acceptedAnswer": {"@type": "Answer", "text": "Close other tabs and apps, use Chrome or Edge, switch to a wired internet connection if possible, and keep your laptop plugged in to avoid battery-saver mode."}}, {"@type": "Question", "name": "How do I exit full screen?", "acceptedAnswer": {"@type": "Answer", "text": "Press Esc on your keyboard at any time to leave full screen mode."}}]}]}</script>
 </head>
 <body class="theme-gta5">
