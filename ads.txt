@@ -1,0 +1,2 @@
+# Paste the ads.txt line from your ad network here, e.g.:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,15 @@
+{
+  "name": "NeonStation",
+  "short_name": "NeonStation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07010f",
+  "theme_color": "#07010f",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

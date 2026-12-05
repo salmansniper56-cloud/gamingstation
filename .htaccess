@@ -1,0 +1,9 @@
+ErrorDocument 404 /404.html
+Redirect 301 /vice-city /vice-city-online.html
+Redirect 301 /gta5 /gta-5-online.html
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/css "access plus 1 month"
+ExpiresByType application/javascript "access plus 1 month"
+ExpiresByType image/svg+xml "access plus 1 year"
+</IfModule>
