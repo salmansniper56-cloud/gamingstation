@@ -133,6 +133,25 @@ section{padding:70px 0}
 .gcard.vc:hover{box-shadow:0 0 0 1px rgba(255,43,214,.6),0 30px 90px -20px rgba(255,43,214,.55)}
 .gcard.g5:hover{box-shadow:0 0 0 1px rgba(43,255,136,.6),0 30px 90px -20px rgba(43,255,136,.45)}
 .gcard.g5 .btn{background:linear-gradient(90deg,#11b864,#0f8fbf)}
+.gcard.deadshot:hover{box-shadow:0 0 0 1px rgba(49,214,255,.6),0 30px 90px -20px rgba(49,214,255,.45)}
+.gcard.deadshot .btn{background:linear-gradient(90deg,#087fa3,#2dd4bf)}
+.gcard.wrongway:hover{box-shadow:0 0 0 1px rgba(255,178,63,.6),0 30px 90px -20px rgba(255,116,38,.45)}
+.gcard.wrongway .btn{background:linear-gradient(90deg,#e85d24,#ffc145)}
+.gcard.nfs:hover{box-shadow:0 0 0 1px rgba(255,97,46,.6),0 30px 90px -20px rgba(255,97,46,.45)}
+.gcard.nfs .btn{background:linear-gradient(90deg,#c8321a,#ff8e32)}
+.art-deadshot{background:radial-gradient(circle at 72% 25%,rgba(20,201,255,.38),transparent 30%),linear-gradient(135deg,#071421,#10212c 54%,#05090f)}
+.art-deadshot::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 46%,rgba(40,220,255,.18) 47%,transparent 48%),repeating-linear-gradient(0deg,transparent 0 34px,rgba(49,214,255,.14) 35px 36px)}
+.art-wrongway{background:radial-gradient(circle at 28% 22%,rgba(255,197,74,.5),transparent 28%),linear-gradient(145deg,#321746,#a63a57 52%,#152444)}
+.art-wrongway::after{content:"";position:absolute;left:8%;right:8%;bottom:18%;height:25%;border:5px solid rgba(255,255,255,.55);border-top:0;transform:skewY(-12deg);box-shadow:0 0 24px rgba(255,197,74,.35)}
+.art-nfs{background:radial-gradient(circle at 72% 28%,rgba(255,179,73,.45),transparent 27%),linear-gradient(145deg,#06111e,#163248 48%,#101116)}
+.art-nfs::after{content:"";position:absolute;left:20%;right:20%;bottom:0;height:55%;background:repeating-linear-gradient(180deg,transparent 0 34px,rgba(255,255,255,.22) 35px 38px);clip-path:polygon(35% 0,65% 0,100% 100%,0 100%)}
+body.theme-deadshot .play-ring{background:linear-gradient(135deg,#087fa3,#2dd4bf)}
+body.theme-wrongway .play-ring{background:linear-gradient(135deg,#e85d24,#ffc145)}
+body.theme-nfs .player{min-height:440px}
+.nfs-launch{min-height:440px}
+.nfs-launch-copy{z-index:1;max-width:620px}
+.nfs-launch-copy h2{font-family:var(--font-display);font-size:clamp(28px,4vw,48px);text-transform:uppercase}
+.nfs-launch-copy p{color:#ddd;margin:12px auto 24px;max-width:560px}
 
 /* Vice City art (pure CSS synthwave sunset) */
 .art-vc{background:linear-gradient(180deg,#2a0650 0%,#a1157a 30%,#ff6a8d 47%,#ffb35c 52%,#20063a 52.5%,#0a0216 100%)}
